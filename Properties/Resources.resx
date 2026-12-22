@@ -1,0 +1,327 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Couleur" xml:space="preserve">
+    <value>Couleur</value>
+  </data>
+  <data name="Ecrire" xml:space="preserve">
+    <value>Écrire</value>
+  </data>
+  <data name="LigneEcriture" xml:space="preserve">
+    <value>Ligne d'écriture</value>
+  </data>
+  <data name="AlignementTexte" xml:space="preserve">
+    <value>Alignement du texte</value>
+  </data>
+  <data name="LignesVides" xml:space="preserve">
+    <value>Lignes vides</value>
+  </data>
+  <data name="LignesDivision" xml:space="preserve">
+    <value>Lignes de division (ligne décorative)</value>
+  </data>
+  <data name="ThemeSombre" xml:space="preserve">
+    <value>Thème sombre</value>
+  </data>
+  <data name="ThemeLumineux" xml:space="preserve">
+    <value>Thème lumineux</value>
+  </data>
+  <data name="InstructionQuitter" xml:space="preserve">
+    <value>Appuyez sur la touche [Q] puis sur Entrée pour quitter</value>
+  </data>
+  <data name="VariablesEtValeurs" xml:space="preserve">
+    <value>Variable &amp; valeurs</value>
+  </data>
+  <data name="ArrierePlanParDefaut" xml:space="preserve">
+    <value>Arrière-plan par défaut</value>
+  </data>
+  <data name="ArrierePlanMagenta" xml:space="preserve">
+    <value>Arrière-plan magenta</value>
+  </data>
+  <data name="ArrierePlanSourdine" xml:space="preserve">
+    <value>Arrière-plan atténué</value>
+  </data>
+  <data name="TexteParDefaut" xml:space="preserve">
+    <value>Texte par défaut</value>
+  </data>
+  <data name="TexteMagenta" xml:space="preserve">
+    <value>Texte magenta</value>
+  </data>
+  <data name="TexteSourdine" xml:space="preserve">
+    <value>Texte atténué</value>
+  </data>
+  <data name="TextePrimaire" xml:space="preserve">
+    <value>Texte primaire</value>
+  </data>
+  <data name="TexteSucces" xml:space="preserve">
+    <value>Texte succès</value>
+  </data>
+  <data name="TexteInfo" xml:space="preserve">
+    <value>Texte information</value>
+  </data>
+  <data name="TexteAvertissement" xml:space="preserve">
+    <value>Texte avertissement</value>
+  </data>
+  <data name="TexteDanger" xml:space="preserve">
+    <value>Texte danger</value>
+  </data>
+  <data name="ArrierePlanPrimaire" xml:space="preserve">
+    <value>Arrière-plan primaire</value>
+  </data>
+  <data name="ArrierePlanSucces" xml:space="preserve">
+    <value>Arrière-plan succès</value>
+  </data>
+  <data name="ArrierePlanInfo" xml:space="preserve">
+    <value>Arrière-plan information</value>
+  </data>
+  <data name="ArrierePlanAvertissement" xml:space="preserve">
+    <value>Arrière-plan avertissement</value>
+  </data>
+  <data name="ArrierePlanDanger" xml:space="preserve">
+    <value>Arrière-plan danger</value>
+  </data>
+  <data name="ParDefaut" xml:space="preserve">
+    <value>Par défaut</value>
+  </data>
+  <data name="Magenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="Sourdine" xml:space="preserve">
+    <value>Atténué</value>
+  </data>
+  <data name="Primaire" xml:space="preserve">
+    <value>Primaire</value>
+  </data>
+  <data name="Succes" xml:space="preserve">
+    <value>Succès</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="Avertissement" xml:space="preserve">
+    <value>Avertissements</value>
+  </data>
+  <data name="Danger" xml:space="preserve">
+    <value>Danger</value>
+  </data>
+  <data name="DivisionGaucheDroite" xml:space="preserve">
+    <value>&lt;-Gauche|Droite-&gt;</value>
+  </data>
+  <data name="TexteAligneGauche" xml:space="preserve">
+    <value>Texte aligné à gauche</value>
+  </data>
+  <data name="TexteAligneDroite" xml:space="preserve">
+    <value>Texte aligné à droite</value>
+  </data>
+  <data name="TexteCentre" xml:space="preserve">
+    <value>Texte aligné au centre</value>
+  </data>
+  <data name="InstructionContinuer" xml:space="preserve">
+    <value>Appuyez sur n'importe quelle touche pour continuer</value>
+  </data>
+  <data name="TexteNoir" xml:space="preserve">
+    <value>Texte noir</value>
+  </data>
+  <data name="TexteBleuFonce" xml:space="preserve">
+    <value>Texte bleu foncé</value>
+  </data>
+  <data name="TexteVertFonce" xml:space="preserve">
+    <value>Texte vert foncé</value>
+  </data>
+  <data name="TexteCyanFonce" xml:space="preserve">
+    <value>Texte cyan foncé</value>
+  </data>
+  <data name="TexteRougeFonce" xml:space="preserve">
+    <value>Texte rouge foncé</value>
+  </data>
+  <data name="TexteMagentaFonce" xml:space="preserve">
+    <value>Texte magenta foncé</value>
+  </data>
+  <data name="TexteJauneFonce" xml:space="preserve">
+    <value>Texte jaune foncé</value>
+  </data>
+  <data name="TexteGrisFonce" xml:space="preserve">
+    <value>Texte gris foncé</value>
+  </data>
+  <data name="TexteBleu" xml:space="preserve">
+    <value>Texte bleu</value>
+  </data>
+  <data name="TexteVert" xml:space="preserve">
+    <value>Texte vert</value>
+  </data>
+  <data name="TexteCyan" xml:space="preserve">
+    <value>Texte cyan</value>
+  </data>
+  <data name="TexteRouge" xml:space="preserve">
+    <value>Texte rouge</value>
+  </data>
+  <data name="TexteJaune" xml:space="preserve">
+    <value>Texte jaune</value>
+  </data>
+  <data name="TexteGris" xml:space="preserve">
+    <value>Texte gris</value>
+  </data>
+  <data name="ArrierePlanNoir" xml:space="preserve">
+    <value>Arrière-plan noir</value>
+  </data>
+  <data name="ArrierePlanBleuFonce" xml:space="preserve">
+    <value>Arrière-plan bleu foncé</value>
+  </data>
+  <data name="ArrierePlanVertFonce" xml:space="preserve">
+    <value>Arrière-plan vert foncé</value>
+  </data>
+  <data name="ArrierePlanCyanFonce" xml:space="preserve">
+    <value>Arrière-plan cyan foncé</value>
+  </data>
+  <data name="ArrierePlanRougeFonce" xml:space="preserve">
+    <value>Arrière-plan rouge foncé</value>
+  </data>
+  <data name="ArrierePlanMagentaFonce" xml:space="preserve">
+    <value>Arrière-plan magenta foncé</value>
+  </data>
+  <data name="ArrierePlanJauneFonce" xml:space="preserve">
+    <value>Arrière-plan jaune foncé</value>
+  </data>
+  <data name="ArrierePlanGrisFonce" xml:space="preserve">
+    <value>Arrière-plan gris foncé</value>
+  </data>
+  <data name="ArrierePlanBleu" xml:space="preserve">
+    <value>Arrière-plan bleu</value>
+  </data>
+  <data name="ArrierePlanVert" xml:space="preserve">
+    <value>Arrière-plan vert</value>
+  </data>
+  <data name="ArrierePlanCyan" xml:space="preserve">
+    <value>Arrière-plan cyan</value>
+  </data>
+  <data name="ArrierePlanRouge" xml:space="preserve">
+    <value>Arrière-plan rouge</value>
+  </data>
+  <data name="ArrierePlanJaune" xml:space="preserve">
+    <value>Arrière-plan jaune</value>
+  </data>
+  <data name="ArrierePlanGris" xml:space="preserve">
+    <value>Arrière-plan gris</value>
+  </data>
+  <data name="PersonnaliserCouleurs" xml:space="preserve">
+    <value>Personnaliser les couleurs selon vos envies</value>
+  </data>
+  <data name="ConsoleTropPetite" xml:space="preserve">
+    <value>Ah, mes yeux ! Pourquoi cette fenêtre de console est-elle si petite ?</value>
+  </data>
+</root>

@@ -1,0 +1,327 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Couleur" xml:space="preserve">
+    <value>顏色</value>
+  </data>
+  <data name="Ecrire" xml:space="preserve">
+    <value>寫作</value>
+  </data>
+  <data name="LigneEcriture" xml:space="preserve">
+    <value>寫一行</value>
+  </data>
+  <data name="AlignementTexte" xml:space="preserve">
+    <value>文字對齊</value>
+  </data>
+  <data name="LignesVides" xml:space="preserve">
+    <value>空行</value>
+  </data>
+  <data name="LignesDivision" xml:space="preserve">
+    <value>分隔線（裝飾線）</value>
+  </data>
+  <data name="ThemeSombre" xml:space="preserve">
+    <value>黑暗主題</value>
+  </data>
+  <data name="ThemeLumineux" xml:space="preserve">
+    <value>明亮主題</value>
+  </data>
+  <data name="InstructionQuitter" xml:space="preserve">
+    <value>按[Q]鍵，然後按Enter退出</value>
+  </data>
+  <data name="VariablesEtValeurs" xml:space="preserve">
+    <value>變數值(&amp; V)</value>
+  </data>
+  <data name="ArrierePlanParDefaut" xml:space="preserve">
+    <value>背景預設值</value>
+  </data>
+  <data name="ArrierePlanMagenta" xml:space="preserve">
+    <value>洋紅色背景</value>
+  </data>
+  <data name="ArrierePlanSourdine" xml:space="preserve">
+    <value>將背景設為靜音</value>
+  </data>
+  <data name="TexteParDefaut" xml:space="preserve">
+    <value>文字預設值</value>
+  </data>
+  <data name="TexteMagenta" xml:space="preserve">
+    <value>洋紅色文字</value>
+  </data>
+  <data name="TexteSourdine" xml:space="preserve">
+    <value>文字靜音</value>
+  </data>
+  <data name="TextePrimaire" xml:space="preserve">
+    <value>主要文字</value>
+  </data>
+  <data name="TexteSucces" xml:space="preserve">
+    <value>文字成功</value>
+  </data>
+  <data name="TexteInfo" xml:space="preserve">
+    <value>資訊文字</value>
+  </data>
+  <data name="TexteAvertissement" xml:space="preserve">
+    <value>文字警告</value>
+  </data>
+  <data name="TexteDanger" xml:space="preserve">
+    <value>文字危險</value>
+  </data>
+  <data name="ArrierePlanPrimaire" xml:space="preserve">
+    <value>主要背景</value>
+  </data>
+  <data name="ArrierePlanSucces" xml:space="preserve">
+    <value>成功背景</value>
+  </data>
+  <data name="ArrierePlanInfo" xml:space="preserve">
+    <value>背景信息</value>
+  </data>
+  <data name="ArrierePlanAvertissement" xml:space="preserve">
+    <value>背景警告</value>
+  </data>
+  <data name="ArrierePlanDanger" xml:space="preserve">
+    <value>危險背景</value>
+  </data>
+  <data name="ParDefaut" xml:space="preserve">
+    <value>預設</value>
+  </data>
+  <data name="Magenta" xml:space="preserve">
+    <value>洋紅色</value>
+  </data>
+  <data name="Sourdine" xml:space="preserve">
+    <value>靜音</value>
+  </data>
+  <data name="Primaire" xml:space="preserve">
+    <value>主要</value>
+  </data>
+  <data name="Succes" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="Avertissement" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="Danger" xml:space="preserve">
+    <value>危險</value>
+  </data>
+  <data name="DivisionGaucheDroite" xml:space="preserve">
+    <value>&lt;-左|右-&gt;</value>
+  </data>
+  <data name="TexteAligneGauche" xml:space="preserve">
+    <value>左對齊文字</value>
+  </data>
+  <data name="TexteAligneDroite" xml:space="preserve">
+    <value>右對齊文字</value>
+  </data>
+  <data name="TexteCentre" xml:space="preserve">
+    <value>文字居中對齊</value>
+  </data>
+  <data name="InstructionContinuer" xml:space="preserve">
+    <value>按任意鍵繼續</value>
+  </data>
+  <data name="TexteNoir" xml:space="preserve">
+    <value>黑色文字</value>
+  </data>
+  <data name="TexteBleuFonce" xml:space="preserve">
+    <value>深藍色文字</value>
+  </data>
+  <data name="TexteVertFonce" xml:space="preserve">
+    <value>深綠色文字</value>
+  </data>
+  <data name="TexteCyanFonce" xml:space="preserve">
+    <value>深青色文字</value>
+  </data>
+  <data name="TexteRougeFonce" xml:space="preserve">
+    <value>深紅色文字</value>
+  </data>
+  <data name="TexteMagentaFonce" xml:space="preserve">
+    <value>深洋紅色文字</value>
+  </data>
+  <data name="TexteJauneFonce" xml:space="preserve">
+    <value>深黃色文字</value>
+  </data>
+  <data name="TexteGrisFonce" xml:space="preserve">
+    <value>深灰色文字</value>
+  </data>
+  <data name="TexteBleu" xml:space="preserve">
+    <value>藍色文字</value>
+  </data>
+  <data name="TexteVert" xml:space="preserve">
+    <value>綠色文字</value>
+  </data>
+  <data name="TexteCyan" xml:space="preserve">
+    <value>青色文字</value>
+  </data>
+  <data name="TexteRouge" xml:space="preserve">
+    <value>紅色文字</value>
+  </data>
+  <data name="TexteJaune" xml:space="preserve">
+    <value>黃色文字</value>
+  </data>
+  <data name="TexteGris" xml:space="preserve">
+    <value>灰色文字</value>
+  </data>
+  <data name="ArrierePlanNoir" xml:space="preserve">
+    <value>黑色背景</value>
+  </data>
+  <data name="ArrierePlanBleuFonce" xml:space="preserve">
+    <value>深藍色背景</value>
+  </data>
+  <data name="ArrierePlanVertFonce" xml:space="preserve">
+    <value>深綠色背景</value>
+  </data>
+  <data name="ArrierePlanCyanFonce" xml:space="preserve">
+    <value>深青色背景</value>
+  </data>
+  <data name="ArrierePlanRougeFonce" xml:space="preserve">
+    <value>深紅色背景</value>
+  </data>
+  <data name="ArrierePlanMagentaFonce" xml:space="preserve">
+    <value>深洋紅色背景</value>
+  </data>
+  <data name="ArrierePlanJauneFonce" xml:space="preserve">
+    <value>深黃色背景</value>
+  </data>
+  <data name="ArrierePlanGrisFonce" xml:space="preserve">
+    <value>背景深灰色</value>
+  </data>
+  <data name="ArrierePlanBleu" xml:space="preserve">
+    <value>藍色背景</value>
+  </data>
+  <data name="ArrierePlanVert" xml:space="preserve">
+    <value>綠色背景</value>
+  </data>
+  <data name="ArrierePlanCyan" xml:space="preserve">
+    <value>青色背景</value>
+  </data>
+  <data name="ArrierePlanRouge" xml:space="preserve">
+    <value>紅色背景</value>
+  </data>
+  <data name="ArrierePlanJaune" xml:space="preserve">
+    <value>黃色背景</value>
+  </data>
+  <data name="ArrierePlanGris" xml:space="preserve">
+    <value>灰色背景</value>
+  </data>
+  <data name="PersonnaliserCouleurs" xml:space="preserve">
+    <value>根據你的喜好自訂顏色</value>
+  </data>
+  <data name="ConsoleTropPetite" xml:space="preserve">
+    <value>啊，我的眼睛！為什麼這個終端機視窗這麼小？</value>
+  </data>
+</root>
