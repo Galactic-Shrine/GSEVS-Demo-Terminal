@@ -12,7 +12,7 @@ Repository: `GSEVS-Demo-Terminal`
 
 Demonstrates the GSEVS terminal library in a console application.
 
-**Status:** Demonstration, not for production. Source has not been published.
+**Status:** Demonstration, not for production.
 
 **Project credit:** ⋞Galactic-Shrine⋟.
 

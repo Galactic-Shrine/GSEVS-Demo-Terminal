@@ -12,7 +12,7 @@ Dépôt : `GSEVS-Demo-Terminal`
 
 Présente la bibliothèque Terminal GSEVS dans une application console.
 
-**Statut :** Démonstration, non destinée à la production. Sources non publiées.
+**Statut :** Démonstration, non destinée à la production.
 
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
